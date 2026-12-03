@@ -3,7 +3,7 @@ title: 20年以上前にガレバンだけで作った自作曲をリマスタ�
 excerpt: 今から22年ほど前に GarageBand で制作した「Palo de Lluvia」というオリジナル曲があるのですが、今回その曲をリマスタリングして TuneCore Japan から全世界に向けて配信リリースしたのでみんな聴いてよ! という宣伝です。
 date: 2026/06/19 19:00
 layout: post
-categories: [info]
+categories: [music]
 og:
   image: /images/2026/06/19/palo-de-lluvia-post_thumbnail.webp
 ---
