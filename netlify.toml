@@ -1,2 +1,57 @@
 [functions]
   node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/weblog/2026010101/"
+  to = "/misc/2026010101/"
+  status = 301
+
+[[redirects]]
+  from = "/weblog/2026011801/"
+  to = "/music/2026011801/"
+  status = 301
+
+[[redirects]]
+  from = "/info/20260301/"
+  to = "/music/20260301/"
+  status = 301
+
+[[redirects]]
+  from = "/weblog/2026042101/"
+  to = "/misc/2026042101/"
+  status = 301
+
+[[redirects]]
+  from = "/weblog/2026042501/"
+  to = "/misc/2026042501/"
+  status = 301
+
+[[redirects]]
+  from = "/weblog/2026050301/"
+  to = "/music/2026050301/"
+  status = 301
+
+[[redirects]]
+  from = "/info/20260524/"
+  to = "/music/20260524/"
+  status = 301
+
+[[redirects]]
+  from = "/weblog/2026061401/"
+  to = "/tech/2026061401/"
+  status = 301
+
+[[redirects]]
+  from = "/info/palo-de-lluvia/"
+  to = "/music/palo-de-lluvia/"
+  status = 301
+
+[[redirects]]
+  from = "/weblog/2026062401/"
+  to = "/tech/2026062401/"
+  status = 301
+
+[[redirects]]
+  from = "/weblog/2026102701/"
+  to = "/tech/2026102701/"
+  status = 301
